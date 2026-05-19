@@ -32,8 +32,8 @@ pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://
 
 ## Production PyPI via GitHub Actions (Trusted Publishing)
 
-1. On **pypi.org**, configure **Trusted Publishing** for project **`causality-sdk`** → link to this GitHub repo and the **`publish`** (or **`release`**) workflow environment as described in PyPI docs.
-2. Create a GitHub **environment** named **`pypi`** (the workflow uses `environment: pypi`) and attach **required reviewers** if you want manual approval gates.
+1. On **pypi.org**, configure **Trusted Publishing** for project **`causality-sdk`** → link this GitHub repository and workflow **`publish`** as described in [PyPI trusted publishers](https://docs.pypi.org/trusted-publishers/).
+2. In the GitHub repo, create an **environment** named **`pypi`** (`publish.yml` uses `environment: pypi`). Add protection rules or required reviewers if you want a gate before publish jobs run.
 3. Push a Git tag:
 
 ```bash
