@@ -4,7 +4,7 @@ Thank you for helping improve the ReplayOS **`causality-sdk`** Python package.
 
 ## Developing locally
 
-From the repository root (`C:\\Users\\chira\\Desktop\\sdk`):
+From the repository root (`sdk`):
 
 ```bash
 python -m venv .venv

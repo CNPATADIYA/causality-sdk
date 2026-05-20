@@ -8,11 +8,18 @@ version = "0.1.0"
 description = "SDK for ReplayOS — AI agent runtime causality infrastructure"
 readme = "README.md"
 requires-python = ">=3.11"
-license = {text = "Apache-2.0"}
-authors = [
-    { name = "ReplayOS Contributors" },
+license = { text = "Apache-2.0" }
+authors = [{ name = "ReplayOS Contributors" }]
+keywords = [
+    "ai",
+    "agents",
+    "causality",
+    "tracing",
+    "observability",
+    "langchain",
+    "crewai",
+    "openai",
 ]
-keywords = ["ai", "agents", "causality", "tracing", "observability", "langchain", "crewai", "openai"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
@@ -48,15 +55,13 @@ dev = [
     "black>=23.0",
     "ruff>=0.1",
 ]
-all = [
-    "causality-sdk[langchain,openai,crewai,kafka,dev]"
-]
+all = ["causality-sdk[langchain,openai,crewai,kafka,dev]"]
 
 [project.urls]
-Homepage = "https://github.com/replayos/causality-sdk"
-Documentation = "https://github.com/replayos/causality-sdk#readme"
-Repository = "https://github.com/replayos/causality-sdk"
-"Bug Tracker" = "https://github.com/replayos/causality-sdk/issues"
+Homepage = "https://github.com/CNPATADIYA/causality-sdk"
+Documentation = "https://github.com/CNPATADIYA/causality-sdk#readme"
+Repository = "https://github.com/CNPATADIYA/causality-sdk"
+"Bug Tracker" = "https://github.com/CNPATADIYA/causality-sdk/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["causality_sdk"]
@@ -73,9 +78,7 @@ target-version = "py311"
 testpaths = ["tests"]
 asyncio_mode = "auto"
 asyncio_default_fixture_loop_scope = "function"
-filterwarnings = [
-    "ignore::DeprecationWarning",
-]
+filterwarnings = ["ignore::DeprecationWarning"]
 
 [tool.mypy]
 python_version = "3.11"

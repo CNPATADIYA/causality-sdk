@@ -1,4 +1,4 @@
-# Quick start — ReplayOS causality-sdk
+# Quick start - ReplayOS causality-sdk
 
 This package emits structured runtime events from AI agents so downstream systems can store timelines, build causality graphs, and replay/debug decisions.
 
@@ -16,7 +16,7 @@ pip install causality-sdk[kafka]
 
 ## Concepts
 
-Every emitted record builds on a shared **event envelope**: stable identifiers (`event_id`, `schema_version`), tenancy (`tenant_id`), tracing (`trace_id`, `span_id`), ordering hints (`sequence_number`), and causality fields (`caused_by`, `influenced_by`) so graphs can be derived later.
+Every emitted record builds on a shared event envelope: stable identifiers (`event_id`, `schema_version`), tenancy (`tenant_id`), tracing (`trace_id`, `span_id`), ordering hints (`sequence_number`), and causality fields (`caused_by`, `influenced_by`) so graphs can be derived later.
 
 Event types include (among others):
 
@@ -24,7 +24,7 @@ Event types include (among others):
 - `MemoryReadEvent`, `MemoryWriteEvent`, `ActionEvent`
 - `PolicyDecisionEvent`, `ReplayCheckpointEvent`
 
-The Pydantic definitions live in **`causality_sdk.schemas.events`** in this repository.
+The Pydantic definitions live in `causality_sdk.schemas.events` in this repository.
 
 ## Minimal trace
 
@@ -50,8 +50,8 @@ async def main():
 # Run with asyncio.run(main()) in an async app
 ```
 
-See the repository **README.md** for LangChain callbacks, OpenAI hooks, and decorators.
+See `README.md` for LangChain callbacks, OpenAI hooks, and decorators.
 
-## Schema reference (platform)
+## Schema reference
 
-The canonical narrative schema document for the full ReplayOS platform lives in the platform monorepo **`docs/event-schema.md`**. When developing only the SDK, rely on `causality_sdk.schemas.events` and the JSON schema published with the platform docs if you mirror it.
+Use `causality_sdk.schemas.events` as the source of truth for SDK event fields and payload structure.
